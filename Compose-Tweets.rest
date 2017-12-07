@@ -18,4 +18,4 @@ Related Documents
 -----------------
 
 * `Composer for Android <https://github.com/twitter/twitter-kit-android/wiki/Compose-Tweets>`__
-* `Composer for iOS <https://dev.twitter.com/twitterkit/ios/compose-tweets>`
+* `Composer for iOS <https://dev.twitter.com/twitterkit/ios/compose-tweets>`__
