@@ -1,0 +1,24 @@
+Download & Import Plugin
+========================
+
+In the main Unity editor open the Asset Store (Window -> Asset Store) and find `Twitter Kit for Unity <https://www.assetstore.unity3d.com/#!/content/84914>`__ by Twitter. Alternatively you can download it directly `here <https://ton.twimg.com/syndication/twitterkit/unity/3.2.1/Twitter-Kit-Unity.zip>`__. 
+
+Post-Import Steps
+=================
+
+1. In the main Unity editor navigate to 'Tools -> Twitter Kit' (make sure the Inspector tab is open) and enter your Twitter App's API Key and API Secret (can be found at https://apps.twitter.com).
+
+2. Drag "TwitterInit.cs" from Assets/Twitter/Scripts/ into any GameObject in your scene. This will allow Twitter Kit to exist within that scene.
+
+App Settings
+============
+In your application's `settings page <https://apps.twitter.com>`__:
+
+- Make sure you have a Callback URL set. E.g., "https://example.com" (or your own URL if you prefer — it won't actually get called)
+
+- Make sure 'Enable Callback Locking' is NOT checked
+
+Once you’ve installed Twitter Kit, visit the following sections for detailed documentation:
+
+* `Log In with Twitter <Log-In-with-Twitter>`__
+* `Compose Tweets <Compose-Tweets>`__
