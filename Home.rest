@@ -1,0 +1,3 @@
+Twitter Kit for Unity provides cross-platform support (iOS & Android) for authorizing users and composing Tweets, allowing you to share great moments from your game with the world.
+
+Check out the `installation page <Installation>`__ to get started.
