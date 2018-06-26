@@ -14,9 +14,7 @@ App Settings
 ============
 In your application's `settings page <https://apps.twitter.com>`__:
 
-- Make sure you have a Callback URL set. E.g., "https://example.com" (or your own URL if you prefer — it won't actually get called)
-
-- Make sure 'Enable Callback Locking' is NOT checked
+- Add the following Callback URL: ``twittersdk://``. Be sure to click 'Update Settings' at the bottom to save your changes. 
 
 Once you’ve installed Twitter Kit, visit the following sections for detailed documentation:
 
